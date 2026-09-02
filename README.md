@@ -34,7 +34,7 @@ Este projeto tem como objetivo praticar técnicas de web scraping utilizando Pyt
 
 ## -> Status
 
-Projeto em desenvolvimento, com foco em fins de estudo e prática de programação.
+Projeto em finalizado, com foco em fins de estudo e prática de programação.
 
 ## -> Autor
 
